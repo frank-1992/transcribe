@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "transcribe",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "ab35f24f-9f17-45ed-b84e-23726bdc894f",
+			"database_name": "transcribe-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
